@@ -1,4 +1,5 @@
 import os
+import httpx
 from typing import Literal
 from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException
