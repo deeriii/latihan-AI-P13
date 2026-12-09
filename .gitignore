@@ -2,3 +2,9 @@
 __pycache__/
 *.pyc
 venv/
+node_modules/
+.next/
+package.json
+package-lock.json
+AGENTS.md
+web/app/layout.js
